@@ -15,7 +15,7 @@ Open `index.html` in a browser. No build step or dependencies are required.
 
 ## Update content
 
-- Edit the HTML files for biographical, research, conference, and teaching content.
+- Edit the HTML files for biographical, research, and teaching content.
 - Replace `assets/cv/Resume.pdf` to update the downloadable CV.
 - Replace `assets/images/HS_pic.jpg` to update the profile photo.
 - Edit `styles.css` for colors, typography, and spacing.
